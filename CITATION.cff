@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Если используете эти данные, укажите источник: vps-radar.ru."
+title: "Цены на VPS у хостеров с оплатой из России (vps-radar.ru)"
+type: dataset
+authors:
+  - name: vps-radar.ru
+    website: "https://vps-radar.ru/"
+url: "https://vps-radar.ru/"
+repository-code: "https://github.com/PavlShe/vps-radar.ru"
+license: CC-BY-4.0
+date-released: "2026-12-02"
