@@ -1,6 +1,6 @@
 # Цены на VPS у хостеров с оплатой из России
 
-Открытые данные [vps-radar.ru](https://vps-radar.ru/) — сравнения тарифов VPS у хостеров, которые принимают карты российских банков, СБП и счёт для ИП. **Данные на 9 декабря 2026:** 882 тарифов у 7 хостеров в 36 странах. Обновление раз в сутки.
+Открытые данные [vps-radar.ru](https://vps-radar.ru/) — сравнения тарифов VPS у хостеров, которые принимают карты российских банков, СБП и счёт для ИП. **Данные на 10 декабря 2026:** 895 тарифов у 7 хостеров в 36 странах. Обновление раз в сутки.
 
 Таблицы со ссылками на все страницы сайта: [https://pavlshe.github.io/vps-radar.ru/](https://pavlshe.github.io/vps-radar.ru/) · Hugging Face: https://huggingface.co/datasets/Pavlshshk/vps-prices-russia
 
@@ -10,7 +10,7 @@
 
 | Страна | Тарифов | Хостеров | От | Медиана |
 |---|---|---|---|---|
-| [Россия](https://vps-radar.ru/vps-rossiya.html) | 123 | 6 | 349 ₽ | 2689 ₽ |
+| [Россия](https://vps-radar.ru/vps-rossiya.html) | 136 | 6 | 349 ₽ | 2940 ₽ |
 | [Казахстан](https://vps-radar.ru/vps-kazahstan.html) | 22 | 2 | 549 ₽ | 1840 ₽ |
 | [Нидерланды](https://vps-radar.ru/vps-niderlandy.html) | 74 | 5 | 490 ₽ | 3379 ₽ |
 | [Германия](https://vps-radar.ru/vps-germaniya.html) | 54 | 4 | 490 ₽ | 3490 ₽ |
@@ -51,7 +51,7 @@
 
 | Хостер | Тарифов | Стран | 1 ГБ+ от | Оплата |
 |---|---|---|---|---|
-| [4VPS](https://vps-radar.ru/hosting-4vps.html) | 430 | 29 | 472 ₽ | СБП, карта РФ, счёт |
+| [4VPS](https://vps-radar.ru/hosting-4vps.html) | 443 | 29 | 472 ₽ | СБП, карта РФ, счёт |
 | [AdminVPS](https://vps-radar.ru/hosting-adminvps.html) | 84 | 12 | 499 ₽ | СБП, карта РФ, ЮMoney, счёт ИП и юрлицу |
 | [IHC](https://vps-radar.ru/hosting-ihc.html) | 23 | 2 | 660 ₽ | СБП, карта РФ, ЮMoney |
 | [McHost](https://vps-radar.ru/hosting-mchost.html) | 15 | 2 | 473 ₽ | СБП, карта РФ, счёт ИП и юрлицу |
@@ -63,7 +63,7 @@
 
 | Файл | Что внутри |
 |---|---|
-| `data/plans.csv` | все 882 тарифов: хостер, страна, город, ядра, память, диск, тип диска, порт, трафик, цена в месяц, цена при оплате за год, минимальный срок, почасовая оплата, IPv4 в цене |
+| `data/plans.csv` | все 895 тарифов: хостер, страна, город, ядра, память, диск, тип диска, порт, трафик, цена в месяц, цена при оплате за год, минимальный срок, почасовая оплата, IPv4 в цене |
 | `data/countries.csv` | страны: тарифов, хостеров, минимальная и медианная цена сервера с 1 ГБ+ |
 | `data/hosters.csv` | хостеры: тарифов, стран, минимальная цена, способы оплаты |
 | `data/history/prices_daily.csv` | цены по дням с 19 ноября 2026 |
@@ -76,7 +76,7 @@
 
 ## In English
 
-Daily VPS price index from [vps-radar.ru](https://vps-radar.ru/): 882 VPS plans of 7 hosting providers that accept payment from Russia (Russian bank cards, SBP, invoices) in 36 countries. Price = RUB per month with one IPv4, monthly billing, no first-month promotions; data as of 2026-12-09. Only providers with an affiliate programme are listed.
+Daily VPS price index from [vps-radar.ru](https://vps-radar.ru/): 895 VPS plans of 7 hosting providers that accept payment from Russia (Russian bank cards, SBP, invoices) in 36 countries. Price = RUB per month with one IPv4, monthly billing, no first-month promotions; data as of 2026-12-10. Only providers with an affiliate programme are listed.
 
 ## Лицензия
 
