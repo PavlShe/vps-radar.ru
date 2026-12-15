@@ -1,6 +1,6 @@
 # Цены на VPS у хостеров с оплатой из России
 
-Открытые данные [vps-radar.ru](https://vps-radar.ru/) — сравнения тарифов VPS у хостеров, которые принимают карты российских банков, СБП и счёт для ИП. **Данные на 14 декабря 2026:** 895 тарифов у 7 хостеров в 36 странах. Обновление раз в сутки.
+Открытые данные [vps-radar.ru](https://vps-radar.ru/) — сравнения тарифов VPS у хостеров, которые принимают карты российских банков, СБП и счёт для ИП. **Данные на 15 декабря 2026:** 895 тарифов у 7 хостеров в 36 странах. Обновление раз в сутки.
 
 Таблицы со ссылками на все страницы сайта: [https://pavlshe.github.io/vps-radar.ru/](https://pavlshe.github.io/vps-radar.ru/) · Hugging Face: https://huggingface.co/datasets/Pavlshshk/vps-prices-russia
 
@@ -25,7 +25,7 @@
 | [Эстония](https://vps-radar.ru/vps-estoniya.html) | 13 | 1 | 590 ₽ | 4900 ₽ |
 | [Латвия](https://vps-radar.ru/vps-latviya.html) | 20 | 2 | 590 ₽ | 5145 ₽ |
 | [Великобритания](https://vps-radar.ru/vps-velikobritaniya.html) | 30 | 4 | 490 ₽ | 3259 ₽ |
-| [Швейцария](https://vps-radar.ru/vps-shvejtsariya.html) | 31 | 4 | 499 ₽ | 3332 ₽ |
+| [Швейцария](https://vps-radar.ru/vps-shvejtsariya.html) | 31 | 4 | 499 ₽ | 3378 ₽ |
 | [Гонконг](https://vps-radar.ru/vps-gonkong.html) | 19 | 2 | 490 ₽ | 3528 ₽ |
 | [Чехия](https://vps-radar.ru/vps-chehiya.html) | 16 | 2 | 490 ₽ | 2080 ₽ |
 | [Испания](https://vps-radar.ru/vps-ispaniya.html) | 32 | 3 | 490 ₽ | 3434 ₽ |
@@ -33,7 +33,7 @@
 | [Болгария](https://vps-radar.ru/vps-bolgariya.html) | 11 | 1 | 690 ₽ | 2385 ₽ |
 | [Канада](https://vps-radar.ru/vps-kanada.html) | 13 | 1 | 472 ₽ | 3920 ₽ |
 | [Литва](https://vps-radar.ru/vps-litva.html) | 13 | 1 | 590 ₽ | 4900 ₽ |
-| [Италия](https://vps-radar.ru/vps-italiya.html) | 26 | 3 | 499 ₽ | 3650 ₽ |
+| [Италия](https://vps-radar.ru/vps-italiya.html) | 26 | 3 | 499 ₽ | 4410 ₽ |
 | [Румыния](https://vps-radar.ru/vps-rumyniya.html) | 7 | 1 | 690 ₽ | 5390 ₽ |
 | [Австрия](https://vps-radar.ru/vps-avstriya.html) | 13 | 1 | 590 ₽ | 4900 ₽ |
 | [Греция](https://vps-radar.ru/vps-gretsiya.html) | 20 | 2 | 472 ₽ | 4200 ₽ |
@@ -76,7 +76,7 @@
 
 ## In English
 
-Daily VPS price index from [vps-radar.ru](https://vps-radar.ru/): 895 VPS plans of 7 hosting providers that accept payment from Russia (Russian bank cards, SBP, invoices) in 36 countries. Price = RUB per month with one IPv4, monthly billing, no first-month promotions; data as of 2026-12-14. Only providers with an affiliate programme are listed.
+Daily VPS price index from [vps-radar.ru](https://vps-radar.ru/): 895 VPS plans of 7 hosting providers that accept payment from Russia (Russian bank cards, SBP, invoices) in 36 countries. Price = RUB per month with one IPv4, monthly billing, no first-month promotions; data as of 2026-12-15. Only providers with an affiliate programme are listed.
 
 ## Лицензия
 
