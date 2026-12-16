@@ -1,6 +1,6 @@
 # Цены на VPS у хостеров с оплатой из России
 
-Открытые данные [vps-radar.ru](https://vps-radar.ru/) — сравнения тарифов VPS у хостеров, которые принимают карты российских банков, СБП и счёт для ИП. **Данные на 15 декабря 2026:** 895 тарифов у 7 хостеров в 36 странах. Обновление раз в сутки.
+Открытые данные [vps-radar.ru](https://vps-radar.ru/) — сравнения тарифов VPS у хостеров, которые принимают карты российских банков, СБП и счёт для ИП. **Данные на 16 декабря 2026:** 895 тарифов у 7 хостеров в 36 странах. Обновление раз в сутки.
 
 Таблицы со ссылками на все страницы сайта: [https://pavlshe.github.io/vps-radar.ru/](https://pavlshe.github.io/vps-radar.ru/) · Hugging Face: https://huggingface.co/datasets/Pavlshshk/vps-prices-russia
 
@@ -10,12 +10,12 @@
 
 | Страна | Тарифов | Хостеров | От | Медиана |
 |---|---|---|---|---|
-| [Россия](https://vps-radar.ru/vps-rossiya.html) | 136 | 6 | 349 ₽ | 2940 ₽ |
-| [Казахстан](https://vps-radar.ru/vps-kazahstan.html) | 22 | 2 | 549 ₽ | 1840 ₽ |
-| [Нидерланды](https://vps-radar.ru/vps-niderlandy.html) | 74 | 5 | 490 ₽ | 3379 ₽ |
-| [Германия](https://vps-radar.ru/vps-germaniya.html) | 54 | 4 | 490 ₽ | 3490 ₽ |
+| [Россия](https://vps-radar.ru/vps-rossiya.html) | 136 | 7 | 349 ₽ | 2840 ₽ |
+| [Казахстан](https://vps-radar.ru/vps-kazahstan.html) | 22 | 3 | 549 ₽ | 2560 ₽ |
+| [Нидерланды](https://vps-radar.ru/vps-niderlandy.html) | 74 | 6 | 490 ₽ | 3379 ₽ |
+| [Германия](https://vps-radar.ru/vps-germaniya.html) | 54 | 5 | 490 ₽ | 3815 ₽ |
 | [Сингапур](https://vps-radar.ru/vps-singapur.html) | 13 | 1 | 490 ₽ | 3490 ₽ |
-| [США](https://vps-radar.ru/vps-ssha.html) | 79 | 2 | 490 ₽ | 4900 ₽ |
+| [США](https://vps-radar.ru/vps-ssha.html) | 79 | 3 | 490 ₽ | 4900 ₽ |
 | [Беларусь](https://vps-radar.ru/vps-belarus.html) | 16 | 2 | 569 ₽ | 1980 ₽ |
 | [Финляндия](https://vps-radar.ru/vps-finlyandiya.html) | 19 | 2 | 499 ₽ | 3379 ₽ |
 | [Польша](https://vps-radar.ru/vps-polsha.html) | 46 | 3 | 490 ₽ | 3490 ₽ |
@@ -57,7 +57,7 @@
 | [McHost](https://vps-radar.ru/hosting-mchost.html) | 15 | 2 | 473 ₽ | СБП, карта РФ, счёт ИП и юрлицу |
 | [ProfitServer](https://vps-radar.ru/hosting-profitserver.html) | 209 | 16 | 490 ₽ | СБП, карта РФ (ЮKassa), WebMoney, счёт юрлицу |
 | [RuVDS](https://vps-radar.ru/hosting-ruvds.html) | 58 | 9 | 349 ₽ | СБП, карта РФ, ЮMoney, счёт юрлицу |
-| [Timeweb Cloud](https://vps-radar.ru/hosting-timeweb-cloud.html) | 63 | 5 |  ₽ | СБП, карта РФ, ЮMoney, счёт юрлицу |
+| [Timeweb Cloud](https://vps-radar.ru/hosting-timeweb-cloud.html) | 63 | 5 | 500 ₽ | СБП, карта РФ, ЮMoney, счёт юрлицу |
 
 ## Файлы
 
@@ -76,7 +76,7 @@
 
 ## In English
 
-Daily VPS price index from [vps-radar.ru](https://vps-radar.ru/): 895 VPS plans of 7 hosting providers that accept payment from Russia (Russian bank cards, SBP, invoices) in 36 countries. Price = RUB per month with one IPv4, monthly billing, no first-month promotions; data as of 2026-12-15. Only providers with an affiliate programme are listed.
+Daily VPS price index from [vps-radar.ru](https://vps-radar.ru/): 895 VPS plans of 7 hosting providers that accept payment from Russia (Russian bank cards, SBP, invoices) in 36 countries. Price = RUB per month with one IPv4, monthly billing, no first-month promotions; data as of 2026-12-16. Only providers with an affiliate programme are listed.
 
 ## Лицензия
 
