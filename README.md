@@ -1,6 +1,6 @@
 # Цены на VPS у хостеров с оплатой из России
 
-Открытые данные [vps-radar.ru](https://vps-radar.ru/) — сравнения тарифов VPS у хостеров, которые принимают карты российских банков, СБП и счёт для ИП. **Данные на 16 декабря 2026:** 895 тарифов у 7 хостеров в 36 странах. Обновление раз в сутки.
+Открытые данные [vps-radar.ru](https://vps-radar.ru/) — сравнения тарифов VPS у хостеров, которые принимают карты российских банков, СБП и счёт для ИП. **Данные на 17 декабря 2026:** 895 тарифов у 7 хостеров в 36 странах. Обновление раз в сутки.
 
 Таблицы со ссылками на все страницы сайта: [https://pavlshe.github.io/vps-radar.ru/](https://pavlshe.github.io/vps-radar.ru/) · Hugging Face: https://huggingface.co/datasets/Pavlshshk/vps-prices-russia
 
@@ -76,7 +76,7 @@
 
 ## In English
 
-Daily VPS price index from [vps-radar.ru](https://vps-radar.ru/): 895 VPS plans of 7 hosting providers that accept payment from Russia (Russian bank cards, SBP, invoices) in 36 countries. Price = RUB per month with one IPv4, monthly billing, no first-month promotions; data as of 2026-12-16. Only providers with an affiliate programme are listed.
+Daily VPS price index from [vps-radar.ru](https://vps-radar.ru/): 895 VPS plans of 7 hosting providers that accept payment from Russia (Russian bank cards, SBP, invoices) in 36 countries. Price = RUB per month with one IPv4, monthly billing, no first-month promotions; data as of 2026-12-17. Only providers with an affiliate programme are listed.
 
 ## Лицензия
 
