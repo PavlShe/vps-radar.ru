@@ -2,7 +2,7 @@
 
 Открытые данные [vps-radar.ru](https://vps-radar.ru/) — сравнения тарифов VPS у хостеров, которые принимают карты российских банков, СБП и счёт для ИП. **Данные на 23 декабря 2026:** 880 тарифов у 8 хостеров в 36 странах. Обновление раз в сутки.
 
-Таблицы со ссылками на все страницы сайта: [https://pavlshe.github.io/vps-radar.ru/](https://pavlshe.github.io/vps-radar.ru/)
+Таблицы со ссылками на все страницы сайта: [https://pavlshe.github.io/vps-radar.ru/](https://pavlshe.github.io/vps-radar.ru/) · Hugging Face: https://huggingface.co/datasets/Pavlshshk/vps-prices-russia
 
 Цена — помесячная оплата с одним IPv4, без акций первого месяца. `comparable = 0` — тариф только от нескольких месяцев или IPv4 не входит в цену.
 
