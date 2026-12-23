@@ -31692,45 +31692,6 @@ date,hoster,country_iso,city,plan,vcpu,ram_gb,price_rub_month,ipv4_included
 2026-12-22,RuVDS,BY,Минск,2 ядра · 2 ГБ,2,2,1840,1
 2026-12-22,RuVDS,BY,Минск,2 ядра · 4 ГБ,2,4,2560,1
 2026-12-22,RuVDS,BY,Минск,4 ядра · 8 ГБ,4,8,5120,1
-2026-12-23,HostVDS,FR,Париж,highload-1,1,4.0,442,1
-2026-12-23,HostVDS,FR,Париж,highload-2,2,8.0,885,1
-2026-12-23,HostVDS,FR,Париж,highload-4,4,16.0,1771,1
-2026-12-23,HostVDS,FR,Париж,highload-8,8,32.0,3544,1
-2026-12-23,HostVDS,FR,Париж,HostVDS-1,1,1.0,132,1
-2026-12-23,HostVDS,FR,Париж,HostVDS-16,4,16.0,2126,1
-2026-12-23,HostVDS,FR,Париж,HostVDS-2,1,2.0,265,1
-2026-12-23,HostVDS,FR,Париж,HostVDS-4,2,4.0,531,1
-2026-12-23,HostVDS,FR,Париж,HostVDS-8,2,8.0,1062,1
-2026-12-23,HostVDS,FR,Париж,HostVDS-8-2,3,8.0,1240,1
-2026-12-23,HostVDS,LV,Riga-2,highload-1,1,4.0,442,1
-2026-12-23,HostVDS,LV,Riga-2,highload-2,2,8.0,885,1
-2026-12-23,HostVDS,LV,Riga-2,HostVDS-1,1,1.0,132,1
-2026-12-23,HostVDS,LV,Riga-2,HostVDS-2,1,2.0,265,1
-2026-12-23,HostVDS,LV,Riga-2,HostVDS-4,2,4.0,531,1
-2026-12-23,HostVDS,LV,Riga-2,HostVDS-8,2,8.0,1062,1
-2026-12-23,HostVDS,LV,Riga-2,HostVDS-8-2,3,8.0,1240,1
-2026-12-23,HostVDS,LV,Riga-1,highload-1,1,4.0,442,1
-2026-12-23,HostVDS,LV,Riga-1,highload-2,2,8.0,885,1
-2026-12-23,HostVDS,LV,Riga-1,HostVDS-1,1,1.0,132,1
-2026-12-23,HostVDS,LV,Riga-1,HostVDS-2,1,2.0,265,1
-2026-12-23,HostVDS,LV,Riga-1,HostVDS-4,2,4.0,531,1
-2026-12-23,HostVDS,LV,Riga-1,HostVDS-8,2,8.0,1062,1
-2026-12-23,HostVDS,LV,Riga-1,HostVDS-8-2,3,8.0,1240,1
-2026-12-23,HostVDS,LV,Riga-1,hostvds-high-frequency-shared-1,1,2.0,442,1
-2026-12-23,HostVDS,LV,Riga-2,highload-1,1,4.0,442,1
-2026-12-23,HostVDS,LV,Riga-2,highload-16,16,64.0,7088,1
-2026-12-23,HostVDS,LV,Riga-2,highload-2,2,8.0,885,1
-2026-12-23,HostVDS,LV,Riga-2,highload-24,24,96.0,10633,1
-2026-12-23,HostVDS,LV,Riga-2,highload-4,4,16.0,1771,1
-2026-12-23,HostVDS,LV,Riga-2,highload-8,8,32.0,3544,1
-2026-12-23,HostVDS,LV,Riga-2,HostVDS-1,1,1.0,132,1
-2026-12-23,HostVDS,LV,Riga-2,HostVDS-16,4,16.0,2126,1
-2026-12-23,HostVDS,LV,Riga-2,HostVDS-2,1,2.0,265,1
-2026-12-23,HostVDS,LV,Riga-2,HostVDS-4,2,4.0,531,1
-2026-12-23,HostVDS,LV,Riga-2,HostVDS-8,2,8.0,1062,1
-2026-12-23,HostVDS,LV,Riga-2,HostVDS-8-2,3,8.0,1240,1
-2026-12-23,HostVDS,LV,Riga-2,hostvds-high-frequency-shared-1,1,2.0,442,1
-2026-12-23,HostVDS,LV,Riga-2,hostvds-high-frequency-shared-2,2,4.0,974,1
 2026-12-23,AdminVPS,DE,,Promo,1,2.0,799,1
 2026-12-23,AdminVPS,DE,,Micro,2,4.0,1279,1
 2026-12-23,AdminVPS,DE,,Start,4,8.0,2069,1
@@ -32619,3 +32580,39 @@ date,hoster,country_iso,city,plan,vcpu,ram_gb,price_rub_month,ipv4_included
 2026-12-23,RuVDS,BY,Минск,2 ядра · 2 ГБ,2,2,1840,1
 2026-12-23,RuVDS,BY,Минск,2 ядра · 4 ГБ,2,4,2560,1
 2026-12-23,RuVDS,BY,Минск,4 ядра · 8 ГБ,4,8,5120,1
+2026-12-23,HostVDS,FR,Париж,highload-1,1,4.0,442,1
+2026-12-23,HostVDS,FR,Париж,highload-16,16,64.0,7088,1
+2026-12-23,HostVDS,FR,Париж,highload-2,2,8.0,885,1
+2026-12-23,HostVDS,FR,Париж,highload-4,4,16.0,1771,1
+2026-12-23,HostVDS,FR,Париж,highload-8,8,32.0,3544,1
+2026-12-23,HostVDS,FR,Париж,HostVDS-1,1,1.0,132,1
+2026-12-23,HostVDS,FR,Париж,HostVDS-16,4,16.0,2126,1
+2026-12-23,HostVDS,FR,Париж,HostVDS-2,1,2.0,265,1
+2026-12-23,HostVDS,FR,Париж,HostVDS-4,2,4.0,531,1
+2026-12-23,HostVDS,FR,Париж,HostVDS-8,2,8.0,1062,1
+2026-12-23,HostVDS,FR,Париж,HostVDS-8-2,3,8.0,1240,1
+2026-12-23,HostVDS,LV,Riga-2,highload-1,1,4.0,442,1
+2026-12-23,HostVDS,LV,Riga-2,highload-2,2,8.0,885,1
+2026-12-23,HostVDS,LV,Riga-2,highload-4,4,16.0,1771,1
+2026-12-23,HostVDS,LV,Riga-2,HostVDS-1,1,1.0,132,1
+2026-12-23,HostVDS,LV,Riga-2,HostVDS-16,4,16.0,2126,1
+2026-12-23,HostVDS,LV,Riga-2,HostVDS-2,1,2.0,265,1
+2026-12-23,HostVDS,LV,Riga-2,HostVDS-4,2,4.0,531,1
+2026-12-23,HostVDS,LV,Riga-2,HostVDS-8,2,8.0,1062,1
+2026-12-23,HostVDS,LV,Riga-2,HostVDS-8-2,3,8.0,1240,1
+2026-12-23,HostVDS,LV,Riga-2,hostvds-high-frequency-shared-1,1,2.0,442,1
+2026-12-23,HostVDS,LV,Riga-2,hostvds-high-frequency-shared-2,2,4.0,974,1
+2026-12-23,HostVDS,LV,Riga-2,highload-1,1,4.0,442,1
+2026-12-23,HostVDS,LV,Riga-2,highload-16,16,64.0,7088,1
+2026-12-23,HostVDS,LV,Riga-2,highload-2,2,8.0,885,1
+2026-12-23,HostVDS,LV,Riga-2,highload-24,24,96.0,10633,1
+2026-12-23,HostVDS,LV,Riga-2,highload-4,4,16.0,1771,1
+2026-12-23,HostVDS,LV,Riga-2,highload-8,8,32.0,3544,1
+2026-12-23,HostVDS,LV,Riga-2,HostVDS-1,1,1.0,132,1
+2026-12-23,HostVDS,LV,Riga-2,HostVDS-16,4,16.0,2126,1
+2026-12-23,HostVDS,LV,Riga-2,HostVDS-2,1,2.0,265,1
+2026-12-23,HostVDS,LV,Riga-2,HostVDS-4,2,4.0,531,1
+2026-12-23,HostVDS,LV,Riga-2,HostVDS-8,2,8.0,1062,1
+2026-12-23,HostVDS,LV,Riga-2,HostVDS-8-2,3,8.0,1240,1
+2026-12-23,HostVDS,LV,Riga-2,hostvds-high-frequency-shared-1,1,2.0,442,1
+2026-12-23,HostVDS,LV,Riga-2,hostvds-high-frequency-shared-2,2,4.0,974,1
