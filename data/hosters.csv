@@ -1,9 +1,10 @@
 hoster,plans,countries,min_rub_1gb_plus,payment,page
 4VPS,430,29,472,"СБП, карта РФ, счёт",https://vps-radar.ru/hosting-4vps.html
 AdminVPS,52,11,569,"СБП, карта РФ, ЮMoney, счёт ИП и юрлицу",https://vps-radar.ru/hosting-adminvps.html
-HostVDS,13,1,131,"МИР, WebMoney",https://vps-radar.ru/hosting-hostvds.html
-IHC,23,2,660,"СБП, карта РФ, ЮMoney",https://vps-radar.ru/hosting-ihc.html
-McHost,15,2,473,"СБП, карта РФ, счёт ИП и юрлицу",https://vps-radar.ru/hosting-mchost.html
+HostVDS,21,2,81,"МИР, WebMoney",https://vps-radar.ru/hosting-hostvds.html
+IHC,23,2,660,"СБП, карта РФ, ЮMoney, счёт юрлицу",https://vps-radar.ru/hosting-ihc.html
+McHost,15,2,473,"карта РФ, счёт ИП и юрлицу, СБП не подтверждена",https://vps-radar.ru/hosting-mchost.html
 ProfitServer,209,16,490,"СБП, карта РФ (ЮKassa), WebMoney, счёт юрлицу",https://vps-radar.ru/hosting-profitserver.html
 RuVDS,56,9,920,"СБП, карта РФ, ЮMoney, счёт юрлицу",https://vps-radar.ru/hosting-ruvds.html
+Serverspace,56,7,630,"СБП, карта РФ, счёт юрлицу",https://vps-radar.ru/hosting-serverspace.html
 Timeweb Cloud,63,5,550,"СБП, карта РФ, ЮMoney, счёт юрлицу",https://vps-radar.ru/hosting-timeweb-cloud.html
